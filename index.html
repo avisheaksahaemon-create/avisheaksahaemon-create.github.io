@@ -1,25 +1,33 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Avisheak Saha Emon - Finance Graduate, Researcher and Technology Enthusiast.">
+  <meta name="description" content="Avisheak Saha Emon — BBA student, finance researcher and aspiring data analyst interested in banking, financial research, data analysis and technology.">
+  <meta name="keywords" content="Avisheak Saha Emon, Finance, Data Analysis, Banking Research, Bangladesh, Portfolio">
+  <meta name="author" content="Avisheak Saha Emon">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Avisheak Saha Emon | Portfolio">
+  <meta property="og:description" content="Finance, research, data analysis and technology portfolio.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Avisheak Saha Emon | Portfolio">
+  <meta name="twitter:description" content="Finance, research, data analysis and technology portfolio.">
+  <meta property="og:url" content="https://avisheaksahaemon-create.github.io/">
+  <meta name="theme-color" content="#090d18">
   <title>Avisheak Saha Emon | Portfolio</title>
-
+  <link rel="canonical" href="https://avisheaksahaemon-create.github.io/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  <canvas id="snow-canvas"></canvas>
+  <canvas id="snow-canvas" aria-hidden="true"></canvas>
 
   <header class="header">
-    <a href="#home" class="logo">AS<span>.</span></a>
-
-    <nav class="nav" id="nav">
+    <a href="#home" class="logo" aria-label="Avisheak Saha Emon home">AS<span>.</span></a>
+    <nav class="nav" id="nav" aria-label="Main navigation">
       <a href="#home" class="active">Home</a>
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
@@ -28,337 +36,240 @@
       <a href="#courses">Courses</a>
       <a href="#contact">Contact</a>
     </nav>
-
     <div class="header-actions">
-      <button class="icon-btn" id="theme-toggle" aria-label="Toggle theme">☀</button>
-      <button class="icon-btn" id="snow-toggle" aria-label="Toggle snowfall">❄</button>
-      <button class="menu-btn" id="menu-toggle" aria-label="Open menu">☰</button>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light and dark theme">☀</button>
+      <button class="icon-btn" id="snow-toggle" type="button" aria-label="Toggle animated stars">✦</button>
+      <button class="menu-btn" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
     </div>
   </header>
 
   <main>
-    <!-- HOME -->
     <section id="home" class="hero section">
       <div class="hero-content reveal">
-        <div class="availability">
-          <span class="status-dot"></span>
-          Welcome to my personal portfolio
-        </div>
-
+        <div class="availability"><span class="status-dot"></span> Welcome to my personal portfolio</div>
         <p class="eyebrow">HELLO, I'M</p>
         <h1>Avisheak Saha <span>Emon.</span></h1>
-
-        <h2 class="hero-subtitle">
-          Finance Graduate <span>|</span> Researcher
-        </h2>
-
-        <p class="hero-description">
-          I am passionate about finance, financial research, data analysis,
-          and technology. I enjoy exploring ideas, solving problems,
-          and turning information into meaningful insights.
-        </p>
-
+        <h2 class="hero-subtitle">BBA Student <span>|</span> Finance Researcher <span>|</span> Aspiring Data Analyst</h2>
+        <p class="hero-description">I am interested in finance, financial research, data analysis and technology. I enjoy exploring ideas, solving problems and turning information into meaningful insights.</p>
         <div class="hero-buttons">
           <a href="#research" class="btn btn-primary">Explore My Research ↗</a>
           <a href="#contact" class="btn btn-outline">Contact Me</a>
+          <a href="cv.pdf" class="btn btn-cv" download><span aria-hidden="true">↓</span> Download CV</a>
         </div>
-
         <div class="social-links">
-          <a href="https://github.com/avisheaksahaemon-create" target="_blank" rel="noopener">GitHub ↗</a>
-          <a href="https://www.linkedin.com/in/avisheak-saha-emon-324b25383/" target="_blank" rel="noopener">LinkedIn ↗</a>
-          <a href="mailto:avisheaksahae@gmail.com">Email ↗</a>
+          <a href="https://github.com/avisheaksahaemon-create" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/avisheak-saha-emon-324b25383/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="mailto:avisheaksahaemon@gmail.com">Email ↗</a>
         </div>
       </div>
 
       <div class="hero-image reveal">
         <div class="image-glow"></div>
         <div class="image-frame">
-          <img src="profile.jpg" alt="Avisheak Saha Emon">
+          <img src="profile.jpg" alt="Portrait of Avisheak Saha Emon" onerror="this.style.display='none'; this.parentElement.classList.add('image-missing');">
+          <div class="image-placeholder" aria-hidden="true">AS.</div>
         </div>
-        <div class="floating-card">
-          <span>🎓</span>
-          <div>
-            <strong>Finance Graduate</strong>
-            <small>National University of Bangladesh</small>
-          </div>
-        </div>
+        <div class="floating-card"><span>🎓</span><div><strong>BBA — Professional</strong><small>National University, Bangladesh</small></div></div>
         <div class="image-decoration">✳</div>
       </div>
-
       <div class="scroll-indicator">SCROLL TO EXPLORE ↓</div>
     </section>
 
-    <!-- ABOUT -->
     <section id="about" class="section">
       <div class="section-heading reveal">
         <p class="eyebrow">GET TO KNOW ME</p>
         <h2>About <span>Me</span></h2>
         <p>A little introduction about my background and interests.</p>
       </div>
-
       <div class="about-grid">
         <div class="about-text reveal">
           <h3>Curious Mind. Analytical Thinking. Continuous Learning.</h3>
-          <p>
-            Hello! I am Avisheak Saha Emon, a Finance graduate from the
-            National University of Bangladesh.
-          </p>
-          <p>
-            My academic interests include banking, financial performance,
-            financial sustainability, investment, and research.
-            I am also interested in technology, programming, and
-            data-driven problem solving.
-          </p>
-          <p>
-            My goal is to continuously develop my knowledge, conduct
-            meaningful research, and contribute to the world of finance
-            and technology.
-          </p>
+          <p>Hello! I am Avisheak Saha Emon, a Bachelor of Business Administration (BBA) student in the Professional programme at National University, Bangladesh.</p>
+          <p>My academic interests include banking, financial performance, financial sustainability, investment and research. I am also interested in technology, programming and data-driven problem solving.</p>
+          <p>My goal is to keep developing my knowledge, conduct meaningful research and contribute to the fields of finance and technology.</p>
         </div>
-
         <div class="about-cards reveal">
-          <div class="info-card">
-            <span>🎓</span>
-            <div>
-              <small>EDUCATION</small>
-              <strong>Bachelor's in Finance</strong>
-            </div>
-          </div>
-          <div class="info-card">
-            <span>🏛️</span>
-            <div>
-              <small>UNIVERSITY</small>
-              <strong>National University of Bangladesh</strong>
-            </div>
-          </div>
-          <div class="info-card">
-            <span>🔬</span>
-            <div>
-              <small>INTEREST</small>
-              <strong>Finance & Research</strong>
-            </div>
-          </div>
-          <div class="info-card">
-            <span>💻</span>
-            <div>
-              <small>PASSION</small>
-              <strong>Technology & Data Analysis</strong>
-            </div>
-          </div>
+          <div class="info-card"><span>🎓</span><div><small>EDUCATION</small><strong>BBA — Professional</strong></div></div>
+          <div class="info-card"><span>🏛️</span><div><small>UNIVERSITY</small><strong>National University, Bangladesh</strong></div></div>
+          <div class="info-card"><span>🔬</span><div><small>INTEREST</small><strong>Finance & Research</strong></div></div>
+          <div class="info-card"><span>💻</span><div><small>PASSION</small><strong>Technology & Data Analysis</strong></div></div>
         </div>
       </div>
     </section>
 
-    <!-- SKILLS -->
-    <section id="skills" class="section alternate">
+    <section id="stats" class="section stats-section alternate">
+      <div class="section-heading reveal">
+        <p class="eyebrow">MY ACADEMIC JOURNEY</p>
+        <h2>Research <span>At A Glance</span></h2>
+        <p>A snapshot of the current banking research project.</p>
+      </div>
+      <div class="stats-grid">
+        <article class="stat-card reveal"><strong class="counter" data-target="36">0</strong><span>Commercial banks in dataset</span></article>
+        <article class="stat-card reveal"><strong class="counter" data-target="4">0</strong><span>Study years (2020–2023)</span></article>
+        <article class="stat-card reveal"><strong class="counter" data-target="5">0</strong><span>Study variables</span></article>
+        <article class="stat-card reveal"><strong class="counter" data-target="1">0</strong><span>Featured research study</span></article>
+      </div>
+      <p class="stats-note">These figures describe the current research dataset and project scope, not published papers or completed conference presentations.</p>
+    </section>
+
+    <section id="skills" class="section">
       <div class="section-heading reveal">
         <p class="eyebrow">WHAT I CAN DO</p>
         <h2>My <span>Skills</span></h2>
         <p>Areas I am learning, developing and working with.</p>
       </div>
-
       <div class="skills-grid">
-        <article class="skill-card reveal">
-          <div class="skill-icon">📊</div>
-          <h3>Finance & Accounting</h3>
-          <p>Financial analysis, banking, financial statements, investment and risk management.</p>
-          <div class="tags"><span>Finance</span><span>Banking</span><span>Accounting</span></div>
-        </article>
-
-        <article class="skill-card reveal">
-          <div class="skill-icon">📈</div>
-          <h3>Research & Analytics</h3>
-          <p>Academic research, data interpretation, descriptive statistics and correlation analysis.</p>
-          <div class="tags"><span>Research</span><span>Statistics</span><span>Excel</span></div>
-        </article>
-
-        <article class="skill-card reveal">
-          <div class="skill-icon">💻</div>
-          <h3>Technology</h3>
-          <p>Website development, digital tools and technology-based problem solving.</p>
-          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-        </article>
-
-        <article class="skill-card reveal">
-          <div class="skill-icon">🧠</div>
-          <h3>Professional Skills</h3>
-          <p>Critical thinking, communication, teamwork, creativity and continuous learning.</p>
-          <div class="tags"><span>Communication</span><span>Teamwork</span><span>Problem Solving</span></div>
-        </article>
+        <article class="skill-card reveal"><div class="skill-icon">📊</div><h3>Finance & Accounting</h3><p>Financial analysis, banking, financial statements, investment and risk management.</p><div class="tags"><span>Finance</span><span>Banking</span><span>Accounting</span></div></article>
+        <article class="skill-card reveal"><div class="skill-icon">📈</div><h3>Research & Analytics</h3><p>Academic research, data interpretation, descriptive statistics and correlation analysis.</p><div class="tags"><span>Research</span><span>Statistics</span><span>Excel</span></div></article>
+        <article class="skill-card reveal"><div class="skill-icon">💻</div><h3>Technology</h3><p>Website development, digital tools and technology-based problem solving.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python basics</span></div></article>
+        <article class="skill-card reveal"><div class="skill-icon">🧠</div><h3>Professional Skills</h3><p>Critical thinking, communication, teamwork, creativity and continuous learning.</p><div class="tags"><span>Communication</span><span>Teamwork</span><span>Problem Solving</span></div></article>
       </div>
     </section>
 
-    <!-- RESEARCH -->
-    <section id="research" class="section">
+    <section id="research" class="section alternate">
       <div class="section-heading reveal">
         <p class="eyebrow">ACADEMIC WORK</p>
         <h2>My <span>Research</span></h2>
         <p>Exploring financial challenges through academic research.</p>
       </div>
-
       <article class="research-card reveal">
-        <div class="research-top">
-          <span class="research-label">BANKING & FINANCIAL RESEARCH</span>
-          <span class="research-number">01 / RESEARCH</span>
-        </div>
-
-        <h3>
-          The Impact of Non-Performing Loans on Financial Performance
-          and Sustainability of Commercial Banks in Bangladesh
-        </h3>
-
-        <p>
-          This study examines how non-performing loans affect the
-          financial performance and sustainability of commercial banks
-          in Bangladesh.
-        </p>
-
+        <div class="research-top"><span class="research-label">BANKING & FINANCIAL RESEARCH</span><span class="research-number">01 / RESEARCH</span></div>
+        <h3>The Impact of Non-Performing Loans on Financial Performance and Sustainability of Commercial Banks in Bangladesh</h3>
+        <p>This study examines how non-performing loans relate to the financial performance and sustainability of commercial banks in Bangladesh.</p>
         <div class="research-details">
           <div><small>COUNTRY</small><strong>Bangladesh</strong></div>
           <div><small>STUDY PERIOD</small><strong>2020–2023</strong></div>
-          <div><small>BANKS</small><strong>36 Commercial Banks</strong></div>
+          <div><small>DATASET</small><strong>36 Banks</strong></div>
           <div><small>THEORY</small><strong>Credit Risk Theory</strong></div>
         </div>
 
-        <div class="tags">
-          <span>NPL</span><span>ROA</span><span>ROE</span>
-          <span>CAR</span><span>LDR</span><span>Panel Regression</span>
+        <div class="research-team">
+          <div class="team-heading">
+            <span class="research-label">RESEARCH TEAM</span>
+            <h4>Authors &amp; Supervisor</h4>
+            <p>Research contributors and academic supervision.</p>
+          </div>
+          <div class="team-grid">
+            <div class="team-member team-lead">
+              <span class="team-role">1ST AUTHOR</span>
+              <strong>Avisheak Saha Emon</strong>
+              <small>Lead Researcher</small>
+            </div>
+            <div class="team-member">
+              <span class="team-role">2ND AUTHOR</span>
+              <strong>Jibon Hawlader</strong>
+              <small>Co-Author</small>
+            </div>
+            <div class="team-member">
+              <span class="team-role">3RD AUTHOR</span>
+              <strong>MD. Raiyan Rubaiyat</strong>
+              <small>Co-Author | Researcher</small>
+            </div>
+            <div class="team-member">
+              <span class="team-role">4TH AUTHOR</span>
+              <strong>Sharmin Akter</strong>
+              <small>Co-Author</small>
+            </div>
+          </div>
+          <div class="supervisor-card">
+            <span aria-hidden="true">🎓</span>
+            <div>
+              <small>RESEARCH SUPERVISOR</small>
+              <strong>Sanjida Islam Nishi</strong>
+              <p>Senior Lecturer, Daffodil Institute of IT</p>
+            </div>
+          </div>
         </div>
 
-        <p class="research-note">
-          Research status: Update this field with your current publication
-          or conference presentation status.
-        </p>
+        <div class="tags"><span>NPL</span><span>ROA</span><span>ROE</span><span>CAR</span><span>LDR</span><span>Panel Regression</span><span>Pearson Correlation</span></div>
+        <p class="research-note">Research status: In progress. Publication and presentation details will be added when confirmed.</p>
       </article>
     </section>
 
-    <!-- PROJECTS -->
-    <section id="projects" class="section alternate">
+    <section id="projects" class="section">
       <div class="section-heading reveal">
         <p class="eyebrow">MY WORK</p>
         <h2>Featured <span>Projects</span></h2>
-        <p>Some of my academic and technology interests.</p>
+        <p>Selected academic and technology projects.</p>
       </div>
-
       <div class="projects-grid">
         <article class="project-card reveal">
-          <div class="project-visual visual-one">📊</div>
+          <div class="project-visual visual-one">🌦️</div>
           <div class="project-content">
-            <span class="project-category">FINANCIAL RESEARCH</span>
-            <h3>Banking Research Analysis</h3>
-            <p>Analyzing non-performing loans and their relationship with financial indicators of Bangladeshi commercial banks.</p>
-            <div class="tags"><span>Excel</span><span>Statistics</span><span>Banking</span></div>
+            <span class="project-category">AI & WEATHER</span>
+            <h3>Smart AI Weather Agent</h3>
+            <p>An AI-powered weather project focused on helping users explore weather information through a smart, assistant-style experience.</p>
+            <div class="tags"><span>AI</span><span>Weather</span><span>Smart Agent</span></div>
+            <span class="project-note">Project showcase</span>
           </div>
         </article>
 
         <article class="project-card reveal">
-          <div class="project-visual visual-two">🛡️</div>
-          <div class="project-content">
-            <span class="project-category">FINTECH PROJECT</span>
-            <h3>FraudShield</h3>
-            <p>An innovative concept for detecting suspicious financial transactions using machine learning and anomaly detection.</p>
-            <div class="tags"><span>FinTech</span><span>AI</span><span>Fraud Detection</span></div>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-visual visual-three">🌐</div>
+          <div class="project-visual visual-two">✈️</div>
           <div class="project-content">
             <span class="project-category">WEB DEVELOPMENT</span>
-            <h3>Personal Portfolio</h3>
-            <p>A responsive personal website showcasing my education, skills, research, projects and professional journey.</p>
-            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <h3>Travel Agent Website</h3>
+            <p>A travel-focused website project designed to present travel services, destinations and trip-planning information in one place.</p>
+            <div class="tags"><span>Website</span><span>Travel</span><span>Web Design</span></div>
+            <span class="project-note">Project showcase</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual visual-three">📊</div>
+          <div class="project-content">
+            <span class="project-category">FINANCIAL DATA & ANALYTICS</span>
+            <h3>FinAction – Enterprise Predictive Analytics Dashboard</h3>
+            <p>An enterprise-focused analytics dashboard project centered on financial data, predictive analysis and presenting insights through an organized dashboard experience.</p>
+            <div class="tags"><span>Finance</span><span>Predictive Analytics</span><span>Dashboard</span></div>
+            <span class="project-note">Project showcase</span>
           </div>
         </article>
       </div>
     </section>
 
-    <!-- COURSES -->
-    <section id="courses" class="section">
+    <section id="courses" class="section alternate">
       <div class="section-heading reveal">
         <p class="eyebrow">NEVER STOP LEARNING</p>
         <h2>Courses & <span>Certifications</span></h2>
-        <p>My learning journey and professional development.</p>
+        <p>My training, courses and verified learning achievements.</p>
       </div>
-
-      <div class="course-list">
-        <article class="course-card reveal">
-          <div class="course-icon">🎓</div>
-          <div class="course-info">
-            <h3>Bachelor's Degree in Finance</h3>
-            <p>National University of Bangladesh</p>
-            <small>Academic Qualification</small>
-          </div>
-          <span class="course-status">Education</span>
-        </article>
-
-        <article class="course-card reveal">
-          <div class="course-icon">📊</div>
-          <div class="course-info">
-            <h3>Data Analysis & Excel</h3>
-            <p>Add your training provider and certificate here.</p>
-            <small>Update with your actual course details</small>
-          </div>
-          <span class="course-status">Add details</span>
-        </article>
-
-        <article class="course-card reveal">
-          <div class="course-icon">💻</div>
-          <div class="course-info">
-            <h3>Web Development</h3>
-            <p>Add your HTML, CSS or JavaScript course details.</p>
-            <small>Update with your actual course details</small>
-          </div>
-          <span class="course-status">Add details</span>
-        </article>
+      <div class="certificate-intro reveal">
+        <span class="certificate-intro-icon">🏅</span>
+        <div><strong>Certificate Gallery</strong>
+          <p>This gallery supports any number of certificates. Upload your certificate images to the <code>certificates</code> folder in your GitHub repository, then add each file's details to the certificate list in <code>script.js</code>.</p>
+        </div>
       </div>
+      <div id="certificate-gallery" class="certificate-grid" aria-live="polite"></div>
+      <p class="course-note">To add more certificates, upload image files into the GitHub <strong>certificates</strong> folder and add another entry to the certificates array in script.js. There is no two-certificate limit.</p>
     </section>
 
-    <!-- CONTACT -->
-    <section id="contact" class="section contact-section alternate">
+    <section id="contact" class="section contact-section">
       <div class="section-heading reveal">
         <p class="eyebrow">LET'S CONNECT</p>
         <h2>Get In <span>Touch</span></h2>
         <p>Have a research opportunity, collaboration or interesting idea? Let's talk.</p>
       </div>
-
       <div class="contact-card reveal">
-        <div class="contact-item">
-          <span>✉</span>
-          <div><small>EMAIL</small>
-            <a href="mailto:avisheaksahae@gmail.com">avisheaksahae@gmail.com</a>
-          </div>
-        </div>
-
-        <div class="contact-item">
-          <span>💼</span>
-          <div><small>LINKEDIN</small>
-            <a href="https://www.linkedin.com/in/avisheak-saha-emon-324b25383/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
-          </div>
-        </div>
-
-        <div class="contact-item">
-          <span>🐙</span>
-          <div><small>GITHUB</small>
-            <a href="https://github.com/avisheaksahaemon-create" target="_blank" rel="noopener">Visit my GitHub ↗</a>
-          </div>
-        </div>
-
-        <a class="btn btn-primary contact-button" href="mailto:avisheaksahae@gmail.com">
-          Send Me an Email ↗
-        </a>
+        <div class="contact-item"><span>✉</span><div><small>EMAIL</small><a href="mailto:avisheaksahaemon@gmail.com">avisheaksahaemon@gmail.com</a></div></div>
+        <div class="contact-item"><span>💼</span><div><small>LINKEDIN</small><a href="https://www.linkedin.com/in/avisheak-saha-emon-324b25383/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a></div></div>
+        <div class="contact-item"><span>🐙</span><div><small>GITHUB</small><a href="https://github.com/avisheaksahaemon-create" target="_blank" rel="noopener noreferrer">Visit my GitHub ↗</a></div></div>
+        <a class="btn btn-primary contact-button" href="mailto:avisheaksahaemon@gmail.com">Send Me an Email ↗</a>
       </div>
     </section>
   </main>
+
+  <div class="certificate-lightbox" id="certificate-lightbox" role="dialog" aria-modal="true" aria-label="Certificate preview">
+    <button class="certificate-lightbox-close" id="certificate-lightbox-close" type="button" aria-label="Close certificate preview">×</button>
+    <img id="certificate-lightbox-image" src="" alt="Full-size certificate preview">
+  </div>
 
   <footer class="footer">
     <a href="#home" class="logo">AS<span>.</span></a>
     <p>Designed & built by Avisheak Saha Emon.</p>
     <p>© <span id="year"></span> All Rights Reserved.</p>
   </footer>
-
-  <button id="back-to-top" aria-label="Back to top">↑</button>
-
+  <button id="back-to-top" type="button" aria-label="Back to top">↑</button>
   <script src="script.js"></script>
 </body>
 </html>
